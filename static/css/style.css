@@ -1,0 +1,12 @@
+.chat-card { max-width:900px; margin: 0 auto; }
+.messages { background: #0c0c0c; }
+.message { padding: 6px 10px; margin-bottom: 8px; border-radius: 10px; max-width: 85%; color:white;}
+.message.me { background: #525252; align-self: flex-end; }
+.message.other { background: #525252; align-self: flex-start; }
+.meta { font-size: 0.75rem; color: darkgray; }
+.username { font-weight: bold; }
+
+@media (max-width: 576px) {
+  .chat-card { margin: 0 8px; }
+  .message { font-size: 0.95rem; }
+}
